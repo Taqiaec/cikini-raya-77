@@ -222,7 +222,7 @@ footer p+p{margin-top:8px}
 
 <header class="wrap top">
   <a class="brand" href="#atas">Cikini Raya <b>77</b></a>
-  <nav class="nav"><a href="#properti">Properti</a><a href="#lokasi">Lokasi</a><a href="#galeri">Galeri</a><a class="btn ghost" href="#formulir">Minta informasi ↗</a></nav>
+  <nav class="nav"><a href="#properti">Properti</a><a href="#lokasi">Lokasi</a><a href="#galeri">Galeri</a><a class="btn ghost wa-cta" href="https://wa.me/62895635499291?text=Halo%2C%20saya%20tertarik%20dengan%20properti%20Jl.%20Cikini%20Raya%20No.%2077.%20Boleh%20minta%20informasi%20lebih%20lanjut%3F" target="_blank" rel="noopener">Hubungi WhatsApp ↗</a></nav>
 </header>
 
 <main id="atas">
@@ -319,32 +319,20 @@ footer p+p{margin-top:8px}
   </div>
 </section>
 
-<section id="formulir" class="band">
-  <div class="wrap form-grid">
+<section id="kontak" class="band">
+  <div class="wrap form-grid" style="align-items:center">
     <div>
       <p class="label acc">05 / Private enquiries</p>
       <h2>Mari bicarakan kemungkinannya.</h2>
       <div class="body" style="margin-top:20px">
-        <p>Isi formulir singkat ini. Kami menghubungi calon pembeli yang serius untuk mengirim informasi lengkap dan mengatur kunjungan ke lokasi.</p>
+        <p>Hubungi kami langsung melalui WhatsApp untuk mendapatkan informasi lengkap, pemeriksaan dokumen, dan mengatur kunjungan ke lokasi.</p>
       </div>
-      <ol class="steps">
-        <li><b>1</b><span>Anda mengisi formulir.</span></li>
-        <li><b>2</b><span>Kami menghubungi Anda untuk memastikan kebutuhan.</span></li>
-        <li><b>3</b><span>Anda menerima informasi dan jadwal survei lokasi.</span></li>
-      </ol>
     </div>
 
-    <form id="lead" novalidate>
-      <div class="f"><label for="nama">Nama lengkap <i>*</i></label><input id="nama" name="nama" type="text" autocomplete="name" required></div>
-      <div class="f"><label for="wa">Nomor WhatsApp <i>*</i></label><input id="wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" pattern="^(\+62|62|0)8[0-9]{7,12}$" required></div>
-      <div class="f full"><label for="pesan">Pesan atau rencana kunjungan</label><textarea id="pesan" name="pesan" placeholder="Opsional"></textarea></div>
-      <div class="hp" aria-hidden="true"><label for="situs">Jangan diisi</label><input id="situs" name="situs" type="text" tabindex="-1" autocomplete="off"></div>
-      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="halaman">
-      <label class="check full f" for="setuju" style="grid-column:1 / -1;flex-direction:row"><input id="setuju" name="setuju" type="checkbox" required><span>Saya bersedia dihubungi terkait properti ini.</span></label>
-      <div class="f full"><button class="btn gold" id="kirim" type="submit">Kirim permintaan</button></div>
-      <p class="smallprint">Data Anda hanya dipakai untuk menghubungi Anda tentang properti ini.</p>
-      <div id="hasil" class="msg" hidden role="status" aria-live="polite"></div>
-    </form>
+    <div class="f full" style="gap:14px">
+      <a class="btn gold wa-cta" href="https://wa.me/62895635499291?text=Halo%2C%20saya%20tertarik%20dengan%20properti%20Jl.%20Cikini%20Raya%20No.%2077.%20Boleh%20minta%20informasi%20lebih%20lanjut%3F" target="_blank" rel="noopener">Hubungi via WhatsApp (+62 895-6354-99291) ↗</a>
+      <p class="smallprint">Terhubung langsung dengan perwakilan penjual untuk informasi dan jadwal survei lokasi.</p>
+    </div>
   </div>
 </section>
 
@@ -355,9 +343,9 @@ footer p+p{margin-top:8px}
     <div class="faq">
       <details><summary>Apakah harganya masih bisa dinegosiasikan?</summary><p>Harga Rp65 miliar dapat didiskusikan. Pembahasan harga dilakukan setelah survei lokasi dan pemeriksaan dokumen.</p></details>
       <details><summary>Apakah pembayaran bisa memakai kredit bank?</summary><p>Bisa. Penjual menerima pembayaran tunai, dan pembeli korporasi dapat menggunakan pembiayaan bank atau skema kombinasi.</p></details>
-      <details><summary>Dokumen apa yang bisa saya periksa?</summary><p>Sertifikat Hak Milik dan dokumen pendukung dapat diperlihatkan kepada calon pembeli yang serius setelah formulir diterima dan kebutuhan dikonfirmasi.</p></details>
+      <details><summary>Dokumen apa yang bisa saya periksa?</summary><p>Sertifikat Hak Milik dan dokumen pendukung dapat diperlihatkan kepada calon pembeli yang serius setelah menghubungi kami dan kebutuhan dikonfirmasi.</p></details>
       <details><summary>Apakah properti ini disewakan?</summary><p>Tidak. Properti ini hanya dijual.</p></details>
-      <details><summary>Kapan saya bisa melihat lokasi?</summary><p>Kunjungan diatur setelah kami menghubungi Anda. Tulis waktu yang Anda inginkan pada kolom catatan di formulir.</p></details>
+      <details><summary>Kapan saya bisa melihat lokasi?</summary><p>Kunjungan dapat diatur sesuai kesepakatan. Silakan hubungi kami melalui WhatsApp untuk menentukan jadwal yang Anda inginkan.</p></details>
     </div>
   </div>
 </section>
@@ -377,79 +365,14 @@ footer p+p{margin-top:8px}
 </dialog>
 
 <script>
-/* ===== Pengaturan ===== */
-// Endpoint penerima formulir. Mengarah ke backend /api/leads yang bisa dicek di halaman /admin.
-var FORM_ENDPOINT = "/api/leads";
-var WA_CONTACT = "62895635499291"; // +62 895-6354-99291
-
 (function(){
-  var form = document.getElementById('lead');
-  var out = document.getElementById('hasil');
-  var btn = document.getElementById('kirim');
-
-  // Tangkap sumber iklan (UTM) agar tiap lead bisa dilacak ke kampanyenya.
-  try{
-    var q = new URLSearchParams(location.search);
-    ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){
-      var el = form.elements[k]; if(el && q.get(k)) el.value = q.get(k);
-    });
-    form.elements['halaman'].value = location.href.split('#')[0];
-  }catch(e){}
-
-  function show(kind, title, text, waUrl){
-    out.className = 'msg' + (kind === 'err' ? ' err' : '');
-    out.innerHTML = '<h3></h3><p></p>';
-    out.firstChild.textContent = title;
-    out.lastChild.textContent = text;
-    if(waUrl){
-      var a = document.createElement('a');
-      a.className = 'btn gold';
-      a.style.marginTop = '18px';
-      a.href = waUrl;
-      a.target = '_blank';
-      a.rel = 'noopener';
-      a.textContent = 'Hubungi via WhatsApp (+62 895-6354-99291) ↗';
-      out.appendChild(a);
-    }
-    out.hidden = false;
-    out.scrollIntoView({block:'nearest', behavior:'smooth'});
-  }
-
-  form.addEventListener('submit', function(ev){
-    ev.preventDefault();
-    out.hidden = true;
-    if(form.elements['situs'].value) return; // bot
-    if(!form.checkValidity()){
-      form.reportValidity();
-      return;
-    }
-    var data = {};
-    new FormData(form).forEach(function(v,k){ if(k !== 'situs') data[k] = v; });
-    data.waktu_kirim = new Date().toISOString();
-
-    function done(demo){
-      form.querySelectorAll('input,select,textarea,button').forEach(function(el){ el.disabled = true; });
-      var waMsg = 'Halo, saya ' + (data.nama || '') + '. Saya baru saja mengisi formulir di website mengenai properti Jl. Cikini Raya No. 77.'
-        + (data.pesan ? '\n\nCatatan: ' + data.pesan : '');
-      var waUrl = 'https://wa.me/' + WA_CONTACT + '?text=' + encodeURIComponent(waMsg);
-      show('ok', 'Terima kasih, ' + (data.nama || '').split(' ')[0] + '.',
-        demo ? 'Ini pratinjau: formulir belum tersambung ke penerima data, jadi tidak ada yang terkirim.'
-             : 'Permintaan Anda sudah kami terima. Kami akan segera menghubungi Anda, atau Anda dapat langsung menghubungi kami melalui WhatsApp di bawah ini.',
-        waUrl);
+  // Lacak klik tombol WhatsApp untuk Meta Pixel / analytics
+  document.querySelectorAll('.wa-cta').forEach(function(el){
+    el.addEventListener('click', function(){
       try{ if(window.fbq) fbq('track','Lead'); }catch(e){}
       try{ if(window.ttq) ttq.track('SubmitForm'); }catch(e){}
       try{ if(window.gtag) gtag('event','generate_lead'); }catch(e){}
-    }
-
-    if(!FORM_ENDPOINT){ done(true); return; }
-
-    btn.disabled = true; btn.textContent = 'Mengirim...';
-    fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(data)})
-      .then(function(r){ if(!r.ok) throw new Error(r.status); btn.disabled = false; done(false); })
-      .catch(function(){
-        btn.disabled = false; btn.textContent = 'Kirim permintaan';
-        show('err','Permintaan belum terkirim.','Periksa koneksi internet Anda lalu coba kirim lagi.');
-      });
+    });
   });
 
   // Galeri
